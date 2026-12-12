@@ -58,10 +58,10 @@ info:
     <div style="width: 100%; display: table; border-collapse:separate; border-spacing:5px;">
     <div style="width: 100%; display: table-row;">
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="BernardoSulzbach, CC BY-SA 4.0 &lt;https://creativecommons.org/licenses/by-sa/4.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:DVD_Rental_Query.png"><img width="256" alt="DVD Rental Query" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/DVD_Rental_Query.png/512px-DVD_Rental_Query.png"></a>
+            <a title="BernardoSulzbach, CC BY-SA 4.0 &lt;https://creativecommons.org/licenses/by-sa/4.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:DVD_Rental_Query.png"><img width="256" alt="DVD Rental Query" src="https://upload.wikimedia.org/wikipedia/commons/f/f2/DVD_Rental_Query.png"></a>
         </div>
         <div style="display: table-cell; padding:5px; width:33%;">
-        <a title="Timo Tijhof, CC BY 4.0 &lt;https://creativecommons.org/licenses/by/4.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:MediaWiki_1.28.0_database_schema.svg"><img width="288" alt="MediaWiki 1.28.0 database schema" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/MediaWiki_1.28.0_database_schema.svg/512px-MediaWiki_1.28.0_database_schema.svg.png"></a>  
+        <a title="Timo Tijhof, CC BY 4.0 &lt;https://creativecommons.org/licenses/by/4.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:MediaWiki_1.28.0_database_schema.svg"><img width="288" alt="MediaWiki 1.28.0 database schema" src="https://upload.wikimedia.org/wikipedia/commons/9/94/MediaWiki_1.28.0_database_schema.svg"></a>  
         </div>
         <div style="display: table-cell; padding:5px; width:33%;">
         <img src="images/DatabaseSchema.png" alt="Example Record-Based Database Schema" width="192">
@@ -100,7 +100,7 @@ textbooks:
   authors: "Adrienne Watt and Nelson Eng"
   edition: "2nd Edition"
   link: https://opentextbc.ca/dbdesign01/open/download?type=pdf
-  image: https://opentextbc.ca/dbdesign01/wp-content/uploads/sites/11/2019/02/OTB008-Database-Design-2018-COVER-350x453.jpg
+  image: https://web.archive.org/web/20221112164549/https://opentextbc.ca/dbdesign01/wp-content/uploads/sites/11/2019/02/OTB008-Database-Design-2018-COVER-350x453.jpg
   isrequired: true 
   freelyavailable: https://opentextbc.ca/dbdesign01/open/download?type=pdf
 - title: "The Little MongoDB Book"
@@ -172,8 +172,8 @@ schedule:
   date: "1"
   title: "Course Overview: What is a Database, and Why Use Them?"
   readings:
-  - rtitle: "Introduction to Databases"
-    rlink: "https://www.techopedia.com/6/28832/enterprise/databases/introduction-to-databases"
+  - rtitle: "Introduction to Databases (link no longer available)"
+    rlink: false
 - week: "0"
   date: "2"
   title: "Managing Data: Text and Files" 

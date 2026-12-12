@@ -10,7 +10,7 @@ info:
     
   models:
     - model: |
-        <a title="Gringer, Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:CousinTree_kinship.svg"><img width="512" alt="CousinTree kinship" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/CousinTree_kinship.svg/512px-CousinTree_kinship.svg.png"></a>
+        <a title="Gringer, Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:CousinTree_kinship.svg"><img width="512" alt="CousinTree kinship" src="https://upload.wikimedia.org/wikipedia/commons/d/d7/CousinTree_kinship.svg"></a>
         <br>
         <iframe src="https://en.wikipedia.org/wiki/GEDCOM#Example" width="100%"></iframe>
       title: "A Flat File Structure: GEDCOM"
@@ -28,7 +28,7 @@ info:
         - What do the curly braces represent?
         - What does the square bracket represent?
       embed: |
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/PythonWeatherClient?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>  
+        (Replit embed no longer available)
     - model: |
         <div align="left">
         <pre>

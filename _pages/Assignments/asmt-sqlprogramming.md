@@ -40,7 +40,7 @@ tags:
   
 ---
 
-In this assignment, you will write a program to implement the [insurance database](https://replit.com/@BillJr99/Sql-ERModels) we considered in class.  Specifically, you may have noticed that it was difficult to create a dependent insurance entry into the `DEPENDENTCOVERAGE` table for every dependent of a given employee.  
+In this assignment, you will write a program to implement the insurance database (link no longer available) we considered in class.  Specifically, you may have noticed that it was difficult to create a dependent insurance entry into the `DEPENDENTCOVERAGE` table for every dependent of a given employee.  
 
 ## Implementing a SQL-based Database Program
 
