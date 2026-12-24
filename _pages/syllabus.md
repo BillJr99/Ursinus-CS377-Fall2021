@@ -172,7 +172,7 @@ schedule:
   date: "1"
   title: "Course Overview: What is a Database, and Why Use Them?"
   readings:
-  - rtitle: "Introduction to Databases (link no longer available)"
+  - rtitle: "Introduction to Databases"
     rlink: false
 - week: "0"
   date: "2"
